@@ -20,5 +20,24 @@ docker logs | View the logs of a   container | docker logs [container]
 docker pull | Pull an image from a   registry | docker pull [image]
 
 ## Dockerfile:
-
+A Dockerfile is a script that contains instructions for building a Docker image. It is used to automate the process of creating a Docker image, which includes installing necessary packages, copying files, setting environment variables, and exposing ports. 
 ## Docker Compose:
+docker compose is a tool that helps to configured and manages multiple docker-containers. It use YAML-documents to define the configurations of the containers.
+version: '3'
+
+services:
+  web:
+    build: .
+    ports:
+      - "8080:80"
+    depends_on:
+      - db
+    environment:
+      - DATABASE_URL=postgres://user:password@db:5432/database
+
+  db:    
+   image: postgres
+   environment:
+      - POSTGRES_USER=user
+      - POSTGRES_PASSWORD=password
+      - POSTGRES_DB=database
