@@ -12,6 +12,7 @@ _Wordpress is gebouwd op PHP._
 
 
 ## Opstart-instructies:
+[https://www.hostinger.com/tutorials/run-docker-wordpress](https://www.hostinger.com/tutorials/run-docker-wordpress)
 1. Open your operating system’s preferred command line interface and check the Docker Compose Installation version:
 `docker compose version`
 This will confirm that the Compose module is working correctly.
